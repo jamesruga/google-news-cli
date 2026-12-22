@@ -1,0 +1,35 @@
+{
+  "name": "gnews-cli",
+  "version": "1.0.0",
+  "description": "A beautiful command-line application to fetch the latest news from Google News",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "gnews": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "top": "node bin/cli.js top",
+    "search": "node bin/cli.js search",
+    "interactive": "node bin/cli.js -i"
+  },
+  "keywords": [
+    "google-news",
+    "news",
+    "cli",
+    "rss",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "date-fns": "^4.1.0",
+    "open": "^10.1.0",
+    "ora": "^8.2.0",
+    "rss-parser": "^3.13.0"
+  }
+}
